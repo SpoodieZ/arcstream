@@ -1,0 +1,92 @@
+export const ESCROW_ABI = [
+  {
+    inputs: [{ name: "_usdc", type: "address" }],
+    stateMutability: "nonpayable",
+    type: "constructor",
+  },
+  {
+    anonymous: false,
+    inputs: [
+      { indexed: true,  name: "jobId",      type: "uint256" },
+      { indexed: true,  name: "client",     type: "address" },
+      { indexed: true,  name: "freelancer", type: "address" },
+      { indexed: false, name: "amount",     type: "uint256" },
+      { indexed: false, name: "description",type: "string"  },
+    ],
+    name: "JobCreated",
+    type: "event",
+  },
+  {
+    anonymous: false,
+    inputs: [
+      { indexed: true,  name: "jobId",      type: "uint256" },
+      { indexed: true,  name: "freelancer", type: "address" },
+      { indexed: false, name: "amount",     type: "uint256" },
+    ],
+    name: "PaymentReleased",
+    type: "event",
+  },
+  {
+    anonymous: false,
+    inputs: [
+      { indexed: true,  name: "jobId",   type: "uint256" },
+      { indexed: true,  name: "client",  type: "address" },
+      { indexed: false, name: "amount",  type: "uint256" },
+    ],
+    name: "PaymentRefunded",
+    type: "event",
+  },
+  {
+    inputs: [
+      { name: "freelancer",   type: "address" },
+      { name: "amount",       type: "uint256" },
+      { name: "description",  type: "string"  },
+    ],
+    name: "createJob",
+    outputs: [{ name: "jobId", type: "uint256" }],
+    stateMutability: "nonpayable",
+    type: "function",
+  },
+  {
+    inputs: [{ name: "jobId", type: "uint256" }],
+    name: "release",
+    outputs: [],
+    stateMutability: "nonpayable",
+    type: "function",
+  },
+  {
+    inputs: [{ name: "jobId", type: "uint256" }],
+    name: "refund",
+    outputs: [],
+    stateMutability: "nonpayable",
+    type: "function",
+  },
+  {
+    inputs: [{ name: "client", type: "address" }],
+    name: "getClientJobs",
+    outputs: [{ name: "", type: "uint256[]" }],
+    stateMutability: "view",
+    type: "function",
+  },
+  {
+    inputs: [{ name: "freelancer", type: "address" }],
+    name: "getFreelancerJobs",
+    outputs: [{ name: "", type: "uint256[]" }],
+    stateMutability: "view",
+    type: "function",
+  },
+  {
+    inputs: [{ name: "", type: "uint256" }],
+    name: "jobs",
+    outputs: [
+      { name: "client",      type: "address" },
+      { name: "freelancer",  type: "address" },
+      { name: "amount",      type: "uint256" },
+      { name: "description", type: "string"  },
+      { name: "status",      type: "uint8"   },
+      { name: "createdAt",   type: "uint256" },
+    ],
+    stateMutability: "view",
+    type: "function",
+  },
+] as const;

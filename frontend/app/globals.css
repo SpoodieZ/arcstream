@@ -1,0 +1,86 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --arc-bg: #060c1a;
+  --arc-surface: #0d1828;
+  --arc-border: #1a2d48;
+  --arc-cyan: #00cfff;
+  --arc-purple: #6b5ef8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--arc-bg);
+  color: #ffffff;
+  font-family: "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@layer components {
+  .card {
+    @apply bg-arc-surface border border-arc-border rounded-2xl;
+  }
+
+  .card-hover {
+    @apply transition-all duration-200 hover:-translate-y-0.5 hover:border-arc-cyan/20 hover:shadow-lg hover:shadow-arc-cyan/5;
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, #00cfff 0%, #6b5ef8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .btn-primary {
+    @apply bg-arc-cyan text-arc-bg font-semibold rounded-xl hover:opacity-90 active:scale-95 transition-all;
+  }
+
+  .btn-outline {
+    @apply border border-arc-border text-white font-semibold rounded-xl hover:border-arc-cyan/50 hover:bg-arc-surface transition-all;
+  }
+
+  .input-field {
+    @apply w-full bg-arc-surface-2 border border-arc-border rounded-xl px-4 py-3 text-white placeholder-arc-muted focus:outline-none focus:border-arc-cyan/50 transition-colors;
+  }
+
+  .section-label {
+    @apply text-xs font-semibold text-arc-cyan uppercase tracking-widest;
+  }
+}
+
+/* RainbowKit custom theme overrides */
+[data-rk] button[data-testid="rk-connect-button"] {
+  background: #0d1828 !important;
+  border: 1px solid #1a2d48 !important;
+  color: #ffffff !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--arc-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--arc-border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2a4060;
+}
