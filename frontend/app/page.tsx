@@ -164,6 +164,44 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Why ArcStream vs traditional */}
+      <section className="max-w-5xl mx-auto px-4 sm:px-6 py-10 pb-20">
+        <div className="text-center mb-14">
+          <p className="section-label mb-3">{tr.compare.label}</p>
+          <h2 className="text-3xl sm:text-4xl font-bold text-white">{tr.compare.title}</h2>
+          <p className="text-arc-muted mt-3 max-w-2xl mx-auto">{tr.compare.subtitle}</p>
+        </div>
+
+        <div className="card overflow-hidden">
+          {/* Header row */}
+          <div className="grid grid-cols-[1fr_1.4fr_1.4fr] sm:grid-cols-[0.8fr_1.6fr_1.6fr] bg-arc-surface-2 border-b border-arc-border">
+            <div className="p-4 text-xs font-semibold text-arc-muted uppercase tracking-wider"></div>
+            <div className="p-4 text-sm font-semibold text-arc-muted flex items-center gap-2">
+              <span className="text-arc-danger">✕</span> {tr.compare.col_traditional}
+            </div>
+            <div className="p-4 text-sm font-semibold text-arc-cyan flex items-center gap-2">
+              <span className="text-arc-success">✓</span> {tr.compare.col_arcstream}
+            </div>
+          </div>
+
+          {/* Rows */}
+          {tr.compare.rows.map((row, i) => (
+            <div
+              key={row.label}
+              className={`grid grid-cols-[1fr_1.4fr_1.4fr] sm:grid-cols-[0.8fr_1.6fr_1.6fr] ${i !== tr.compare.rows.length - 1 ? "border-b border-arc-border" : ""}`}
+            >
+              <div className="p-4 text-sm font-semibold text-white flex items-center">{row.label}</div>
+              <div className="p-4 text-sm text-arc-muted leading-relaxed border-l border-arc-border">{row.traditional}</div>
+              <div className="p-4 text-sm text-white leading-relaxed border-l border-arc-border bg-arc-cyan/5">{row.arcstream}</div>
+            </div>
+          ))}
+        </div>
+
+        <div className="mt-8 card border-arc-purple/20 p-6 text-center">
+          <p className="text-arc-muted leading-relaxed max-w-3xl mx-auto">{tr.compare.takeaway}</p>
+        </div>
+      </section>
+
       {/* Payment modes */}
       <section className="max-w-5xl mx-auto px-4 sm:px-6 py-10 pb-20">
         <div className="text-center mb-14">

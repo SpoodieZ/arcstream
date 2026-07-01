@@ -78,6 +78,53 @@ export const t = {
       ],
     },
 
+    // Landing — Why ArcStream vs traditional
+    compare: {
+      label: "Why ArcStream",
+      title: "Why not just use a bank or Upwork?",
+      subtitle: "Same job — payments — done faster, cheaper, and without asking you to trust a middleman.",
+      col_traditional: "Traditional",
+      col_arcstream: "ArcStream",
+      rows: [
+        {
+          label: "Speed",
+          traditional: "Bank wire: 1–5 days. Freelance platforms hold funds 5–14 days.",
+          arcstream: "Streams every second. Withdraw instantly, anytime.",
+        },
+        {
+          label: "Fees",
+          traditional: "Wire fees $15–50, PayPal 2.9%+, platforms cut 10–20%.",
+          arcstream: "Near-zero gas. No platform cut, ever.",
+        },
+        {
+          label: "Trust",
+          traditional: "You trust the platform — or hope the client pays on time.",
+          arcstream: "Funds are locked in the contract before work even starts.",
+        },
+        {
+          label: "Disputes",
+          traditional: "Support tickets, arbitration, can take weeks.",
+          arcstream: "Client releases or refunds directly on-chain — no arbiter needed.",
+        },
+        {
+          label: "Borders",
+          traditional: "Bank account + KYC required, FX fees for cross-border.",
+          arcstream: "Only a wallet needed. Pay anyone, anywhere, in USDC.",
+        },
+        {
+          label: "Operations",
+          traditional: "HR/accounting runs payroll manually every cycle.",
+          arcstream: "Set once. The contract enforces itself, 24/7, no server needed.",
+        },
+        {
+          label: "Transparency",
+          traditional: "Opaque backend — you just have to trust the company.",
+          arcstream: "Every transaction is on-chain and publicly verifiable.",
+        },
+      ],
+      takeaway: "Every traditional option needs a third party to hold your trust — a bank, a platform, an HR team. ArcStream replaces that trust with code: the money is already locked, the rules are already written, and no one can change their mind halfway through.",
+    },
+
     // Landing — Guide
     guide: {
       label: "User Guide",
@@ -374,6 +421,52 @@ export const t = {
           description: "Thanh toán subscription, retainer hoặc SLA — tự động và minh bạch.",
         },
       ],
+    },
+
+    compare: {
+      label: "Vì sao chọn ArcStream",
+      title: "Sao không dùng ngân hàng hay Upwork?",
+      subtitle: "Cùng là thanh toán — nhưng nhanh hơn, rẻ hơn, và không cần tin tưởng một bên trung gian nào.",
+      col_traditional: "Truyền thống",
+      col_arcstream: "ArcStream",
+      rows: [
+        {
+          label: "Tốc độ",
+          traditional: "Chuyển khoản ngân hàng: 1–5 ngày. Platform freelance giữ tiền 5–14 ngày.",
+          arcstream: "Stream từng giây. Rút bất cứ lúc nào, ngay lập tức.",
+        },
+        {
+          label: "Phí",
+          traditional: "Phí wire $15–50, PayPal 2.9%+, platform cắt 10–20%.",
+          arcstream: "Gas gần như bằng 0. Không ai cắt %, không bao giờ.",
+        },
+        {
+          label: "Niềm tin",
+          traditional: "Phải tin platform — hoặc hy vọng client trả đúng hẹn.",
+          arcstream: "Tiền đã khóa trong smart contract trước cả khi bắt đầu làm việc.",
+        },
+        {
+          label: "Tranh chấp",
+          traditional: "Gửi ticket hỗ trợ, chờ phân xử, có thể mất vài tuần.",
+          arcstream: "Client tự release hoặc refund trực tiếp on-chain — không cần trọng tài.",
+        },
+        {
+          label: "Biên giới",
+          traditional: "Cần tài khoản ngân hàng, KYC, phí chuyển đổi ngoại tệ.",
+          arcstream: "Chỉ cần một ví. Trả cho bất kỳ ai, ở bất kỳ đâu, bằng USDC.",
+        },
+        {
+          label: "Vận hành",
+          traditional: "HR/kế toán phải chạy payroll thủ công mỗi kỳ.",
+          arcstream: "Thiết lập một lần. Contract tự thực thi 24/7, không cần server.",
+        },
+        {
+          label: "Minh bạch",
+          traditional: "Backend đóng kín — bạn chỉ có thể tin vào công ty.",
+          arcstream: "Mọi giao dịch đều on-chain và ai cũng kiểm chứng được.",
+        },
+      ],
+      takeaway: "Mọi giải pháp truyền thống đều cần một bên thứ ba giữ niềm tin hộ bạn — ngân hàng, platform, đội HR. ArcStream thay niềm tin đó bằng code: tiền đã khóa sẵn, quy tắc đã viết sẵn, và không ai có thể đổi ý giữa chừng.",
     },
 
     guide: {
